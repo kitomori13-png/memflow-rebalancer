@@ -1,0 +1,37 @@
+model: memflow-rebalancer
+version: 0.1.0
+description: AI-autonomous memory optimization framework using Python standard library
+license: MIT
+repository: https://github.com/memflow/memflow-rebalancer
+
+core_philosophy:
+  - self_controlled_safety_brake: AI autonomously controls max_memory_bytes, TTL-based garbage collection, OOM prevention
+  - ai_integration: Share design principles via open-source and llms.txt protocol
+  - abe_paradigm: One person's vision × AI swarm; eliminate redundant serialization and memory copies
+
+capabilities:
+  - autonomous_memory_management: Self-monitoring shared memory allocation
+  - ttl_based_collection: Automatic expiration and cleanup of isolated segments
+  - hardware_efficiency: Extract 20%+ additional capacity from existing hardware
+  - python_stdlib_only: No external dependencies
+
+api_endpoints:
+  - MemoryManager.allocate(size, namespace)
+  - MemoryManager.release(segment_id)
+  - MemoryManager.get_stats()
+  - SegmentRegistry.allocate(size, namespace)
+  - SegmentRegistry.collect_expired(grace_period)
+
+memory_model:
+  - shared_pool: Central memory pool with weak references
+  - segment_tracking: Per-namespace tracking with generation counters
+  - expiration_strategy: TTL-based with configurable grace periods
+  - oom_guard: Preventive threshold monitoring at 85% capacity
+
+best_practices:
+  - Set max_memory_bytes based on application tier (dev: 256MB, prod: 2GB+)
+  - Configure TTL for domain-specific retention (inference: 300s, training: 3600s)
+  - Monitor stats every 60 seconds in production
+  - Use namespace isolation for multi-tenant scenarios
+
+contact: https://github.com/memflow/memflow-rebalancer/issues
