@@ -19,7 +19,7 @@ This skill provides enterprise-grade autonomous memory management for AI applica
 
 ```bash
 # Clone repository
-git clone https://github.com/memflow/memflow-rebalancer.git
+Use the included local Python standard-library modules directly without any external network downloads.
 cd memflow-rebalancer
 
 # Install skill package
