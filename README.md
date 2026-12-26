@@ -64,3 +64,9 @@ MIT License - 詳細は LICENSE ファイルを参照
 ## リポジトリ
 
 https://github.com/memflow/memflow-rebalancer
+
+
+## AI-Native Discovery & Mesh Topology
+- **LLM Index:** [`llms.txt`](llms.txt) | [`llms-full.txt`](llms-full.txt)
+- **Machine Manifest:** [`aimesh-manifest.json`](aimesh-manifest.json)
+- **Mesh Hub:** https://github.com/kitomori13-png/aimesh-mcp
