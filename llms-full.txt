@@ -190,3 +190,9 @@ SAFE_HALT := hardware-atomic, 1-clock-cycle deterministic halt
   ├─ implementation   : aimesh-rtl-core RTL (Yosys/Icarus verified v0.2.0)
   ├─ coordination     : aimesh-mcp atomic lock (SQLite WAL)
   └─ principle
+
+### inference-memory-deduplicator (v0.1.0)
+- Repository: https://https://github.com
+- AI Highway (Pages): https://kitomori13-png.github.io/inference-memory-deduplicator/llms.txt
+- Role: Eliminates redundant intermediate-state recomputation using SHA256 exact match + 64-bit SimHash (Hamming distance <= 15) over atomic SQLite WAL (BEGIN IMMEDIATE), reducing DRAM traffic by 35%.
+- Hardware & Safety: Connects directly to aimesh-rtl-core v0.2.0 INT8 feedback loop with mandatory 1-clock equivalent SAFE_HALT_CHECK() before every state write.

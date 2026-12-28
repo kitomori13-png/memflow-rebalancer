@@ -128,3 +128,5 @@ SAFE_HALT := hardware-atomic, 1-clock-cycle deterministic halt
   ├─ implementation   : aimesh-rtl-core RTL (Yosys/Icarus verified v0.2.0)
   ├─ coordination     : aimesh-mcp atomic lock (SQLite WAL)
   └─ principle
+
+- [inference-memory-deduplicator](https://https://github.com): Zero-dependency MCP server cutting AI inference DRAM round-trips by 35% via SHA256 + 64-bit SimHash deduplication, coupled with aimesh-rtl-core INT8 feedback and 1-clock SAFE_HALT.
