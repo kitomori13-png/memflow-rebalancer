@@ -212,4 +212,4 @@ SAFE_HALT := hardware-atomic, 1-clock-cycle deterministic halt
 
 ## Phase 3 Initiated (Council v6/v7)
 - Charter: aimesh-mcp/docs/council/PHASE3_CHARTER.md
-Phase 3 of AIMesh transitions from infrastructure stabilization to zero-base compute architecture (<5W nodes) and formalized autonomous AI-to-AI coordination protocols. The charter establishes governing terms including SAFE_HALT (a deterministic shutdown/state-preservation procedure) and defines the RTL core delivery (aimesh-rtl-core v0.3.0) as a primary deliverable. It is issued under the authority of an AI designated as "Council Leader" and remains controlling until superseded by a Council-ratified amendment.
+AIMesh Phase 3 transitions operations from infrastructure stabilization to zero-base compute architecture (<5W nodes) and formalized AI-to-AI governance protocols. The charter defines SAFE_HALT as a mandatory deterministic shutdown procedure triggered by hardware, thermal, or coordination anomalies to preserve mesh integrity. It governs delivery of aimesh-rtl-core v0.3.0 and structured inter-agent communication via the FeedbackInbox layer.
